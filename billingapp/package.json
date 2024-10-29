@@ -35,14 +35,14 @@
     }
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "electron-start": "electron .",
     "pack": "electron-builder --dir",
     "dist": "electron-builder",
-    "start-server": "cd ../server && npm run dev",
+    "start-server": "node init && cd ../server && npm run dev",
     "electron-dev": "concurrently \"cross-env BROWSER=none npm start\" \"wait-on http://localhost:3000 && electron .\""
   },
   "eslintConfig": {
@@ -72,10 +72,3 @@
     "tailwindcss": "^3.4.3"
   }
 }
-
-
-
-
-
-
-
